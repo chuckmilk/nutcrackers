@@ -241,9 +241,9 @@ input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
  <button data-tab="more"><svg><use href="#i-more"/></svg>More</button>
 </nav>
 
-<input type="file" id="fileCam" accept="image/*" capture="environment" class="sr" tabindex="-1">
-<input type="file" id="fileLib" accept="image/*" class="sr" tabindex="-1">
-<input type="file" id="fileJson" accept="application/json,.json" class="sr" tabindex="-1">
+<input type="file" id="fileCam" aria-label="Take a photo of a nutcracker" accept="image/*" capture="environment" class="sr" tabindex="-1">
+<input type="file" id="fileLib" aria-label="Choose a nutcracker photo from your library" accept="image/*" class="sr" tabindex="-1">
+<input type="file" id="fileJson" aria-label="Import a collection backup file" accept="application/json,.json" class="sr" tabindex="-1">
 
 <script>
 {
@@ -402,7 +402,7 @@ function renderLibrary(){
     <div class="row" style="flex-wrap:nowrap"><input type="search" id="q" placeholder="Search name or item #" value="${esc(S.q)}" aria-label="Search my nutcrackers" style="flex:1">
      <select id="srt" aria-label="Sort" style="width:auto;flex:none;max-width:44%"><option value="recent">Newest</option><option value="name">A–Z</option><option value="series">By series</option><option value="price">Price</option></select></div>
     <div class="row" style="justify-content:space-between"><span class="note" id="libCount">${list.length} shown</span>
-     <button class="btn small" id="colsBtn" aria-label="Change photo size">${cols===2?'Smaller photos':'Bigger photos'}</button></div>
+     <button class="btn small" id="colsBtn">${cols===2?'Smaller photos':'Bigger photos'}</button></div>
    </div>
    <div id="libGrid">${libGridHtml(list,all)}</div>
   </div>`;
